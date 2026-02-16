@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get Your Product</title>
+
+    <!-- Meta Pixel -->
+    <script>
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        '');
+        
+        fbq('init', ''); // Seu Pixel ID
+        fbq('track', 'PageView'); // Rastreia a visita na página
+  
+        // Evento de compra (Purchase)
+        fbq('track', 'Purchase', { 
+            value: 35.00, // Substitua pelo valor real da compra
+            currency: 'USD' // Moeda da transação
+        });
+      </script>
+      <noscript>
+        <img height="1" width="1" style="display:none" 
+             src=""/>
+      </noscript>
+      <!-- Fim do Meta Pixel -->
+
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f9f9f9;
+            color: #333;
+            text-align: center;
+        }
+
+        .content {
+            padding: 50px 20px;
+        }
+
+        .thank-you {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .description {
+            font-size: 16px;
+            margin-bottom: 30px;
+            color: #555;
+        }
+
+        .gif-image {
+            width: 100%;
+            max-width: 400px;
+            margin: 0 auto 30px;
+            display: block;
+            border-radius: 8px;
+        }
+
+        .button {
+            text-decoration: none;
+            background: #28a745;
+            color: #fff;
+            font-size: 18px;
+            padding: 12px 25px;
+            border-radius: 5px;
+            margin: 20px 10px;
+            display: inline-block;
+            transition: background 0.3s ease;
+            position: relative;
+            animation: shake 1.5s infinite;
+        }
+
+        .button:hover {
+            background: #218838;
+        }
+
+        .button-group {
+            text-decoration: none;
+            background: #007bff;
+            color: #fff;
+            font-size: 18px;
+            padding: 12px 25px;
+            border-radius: 5px;
+            margin: 20px 10px;
+            display: inline-block;
+            transition: background 0.3s ease;
+        }
+
+        .button-group:hover {
+            background: #0056b3;
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-5px); }
+            50% { transform: translateX(5px); }
+            75% { transform: translateX(-5px); }
+        }
+
+        footer {
+            margin-top: 50px;
+            font-size: 14px;
+            color: #777;
+        }
+
+        footer a {
+            color: #007bff;
+            text-decoration: none;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="content">
+        <img src="https://www.oliverwyman.com/content/dam/oliver-wyman/v2/tmp/retail-and-consumer-goods-mobile.gif" 
+             alt="Retail and Consumer Goods Animation" 
+             class="gif-image">
+        <div class="thank-you">Thank You for Your Purchase.!</div>
+        <div class="description">
+           Click the button below to receive your product directly on Telegram.
+        </div>
+        </div>
+         <!--link de Mega do conteudo desejado-->
+        <a href="https://mega.nz/folder/tMM0AZ6R#ppOLWOQEASeDvkx5u6Na2A" class="button" target="_blank">Get Your Product</a>
+
+    <!--link de Group-->
+        <a href="https://t.me/+Wptcdin7HW81ZGFk" class="button-group" target="_blank">join Our Group for Updates</a>
+    </div>
+    <footer>
+         <!--link do seu teleg-->
+        © 2024 | Support available on <a href="https://t.me/ADMJY7" target="_blank">Telegram</a>
+    </footer>
+</body>
+</html>
